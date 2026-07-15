@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
 
-    console.log("His Grace Ministry Church website loaded.");
+    console.log("His Grace Ministries Church website loaded.");
 
 
     // Smooth scrolling for navigation links
